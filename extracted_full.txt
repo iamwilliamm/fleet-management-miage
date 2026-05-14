@@ -1,0 +1,189 @@
+D:\Sauvegarde_D\Autres\Documents_Divers\Exam_Dev_TD_TP\2019\banniere_ensit.jpg
+/Hewlett-Packard HP Color LaserJet CM2320nf MFP
+IntelliJ IDEA - Vikidia, l'encyclopédie des 8-13 ans
+Conseils pour développer le parc automobile d'une entreprise
+En-tête de table des matières
+ÌÍÇÞÊÂTFÜUS1ÐÚÐÁXLÛÛÀÀ==
+#"Dg"$f5h5h5h5h5h5h5$
+e : 4 semainesING2  2025 - 2026UE
+un parc automobileTable des mati
+res TOC \o "1-3" \h \z \u  HYPERLINK \l "_Toc193444036" 1	Intitul
+du projet	 PAGEREF _Toc193444036 \h 2 HYPERLINK \l "_Toc193444037" 2	Cadre de r
+rence	 PAGEREF _Toc193444037 \h 2 HYPERLINK \l "_Toc193444038" 3	Objectif g
+ral	 PAGEREF _Toc193444038 \h 2 HYPERLINK \l "_Toc193444039" 4	Objectifs sp
+cifiques	 PAGEREF _Toc193444039 \h 2 HYPERLINK \l "_Toc193444040" 5	Gestion des activit
+s	 PAGEREF _Toc193444040 \h 2 HYPERLINK \l "_Toc193444041" 6	Contraintes et sp
+cification	 PAGEREF _Toc193444041 \h 3 HYPERLINK \l "_Toc193444042" 7	Travail
+faire	 PAGEREF _Toc193444042 \h 3 HYPERLINK \l "_Toc193444043" 8	D
+: un 01) mois.	 PAGEREF _Toc193444043 \h 3Intitul
+du projetConception et r
+un logiciel de gestion de parc informatique d
+; cas de MIAGE Holding Cadre de r
+renceMIAGE Holding est une entreprise qui travaille dans le domaine de l
+informatique avec diff
+rents secteurs comme le g
+nie logiciel, le reseau, l
+intelligence artificielle, le data science, les objets connect
+s, la bio-informatique. Elle a son si
+Abidjan avec des repr
+Ivoire. Cette entreprise est prestataire de service et poss
+des responsables et aussi pour les missions d
+intervention.                                                                                                                                                              Le responsable de la logistique exprime le besoin d
+avoir un outil de gestion du parc automobile pour suivre son activit
+ensemble et une gestion rationnelle de ses ressources. Soci
+taire ouvre un compte, fait des versements et peut retirer de l
+argent selon sa disponibilit
+. Pour les responsables, un v
+hicule leur est affect
+il paient sur 5 ans. Il y a des voitures que l
+on utilise pour les missions d
+intervention sur une dur
+e. Les voitures lorsqu
+elles sont en panne, elles sont r
+es et remises en services. Une voiture selon son
+tre en service, panne ou hors service.  Chaque ann
+e pour une voiture donn
+es la visite technique est faite et une assurance est pay
+une mission le carburant et les frais annexes sont pris en compteObjectif g
+cideurs et aux utilisateurs un outil qui permette de produire des
+tats de statistiques et de gestion.Objectifs sp
+cifiquesLe logiciel dans ses fonctionnalit
+rer le parc automobile (mission, visites techniques, assurances, affectation, localisation, inventaire, r
+hicule de son achat jusqu
+; produire de la statistique (disponible, non disponible, en mission etc.)
+re, etc.).Gestion des activit
+s par la logistique  avec une trace de toutes les op
+rations et une visibilit
+ensemble du parc automobile.Les diff
+ration se font avec une habilitations des agents de la logistique c
+-dire que chacun y acc
+tres de connexion.Chaque soci
+ro avec les images et scan des papiers tels que la carte grise, l
+assurance, etc.Contraintes et sp
+cificationLes contraintes du projet sont
+:utiliser les notions de Programmations Orient
+e Objets, les concepts de g
+analyse UML.utiliser l
+environnement IntelliJ, JavaFX, Scene builder.utiliser des bases de donn
+es pour le stockage des donn
+narios de test et validation de votre logicielse connecter au logiciel par une fen
+tre de connexion (nom utilisateur, mot de passe, en utilisant le privil
+ge de chaque utilisateur)
+rentes interfaces graphiques
+; Concevoir une page d
+accueil avec un logo (
+concevoir) et les diff
+utilisateur, manuel d
+installation, contrat de maintenance).les outils de d
+s.le code.la base de donn
+esToute cette documentation doit
+rique le jour de la pr
+sentation du projet.D
+appuie sur le chronogramme suivant
+: 5 jours5 jours5 jours5 jours 5 jours4 jours1 jourConception syst
+informationCodageTest et validationMise en exploitationPr
+sentation et recette client"#&')+,-2345679:;<^
+[CJKHOJPJQJaJmHnHsHtHu#h
+f#
+									6	7	8	9	:	;	M	N	O	P	X	h	i	j	k	l	m	n	o	p	q
+[CJKHOJPJQJaJmHnHsHtHu$jh
+[0JUmHnHu
+
+
+
+
+
+
+
+
+
+ 
+<
+=
+>
+?
+@
+A
+V
+W
+X
+Y
+a
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+[0JmHnHu&'()*+,-./KLMNOPefghp
+h4^6CJOJQJaJ(h>3uh4^6>*B*
+CJOJQJaJphp
+%h>3uh4^6B*
+CJOJQJaJphp
+$#-;?@IVWt
+ICJOJQJaJh%WYCJOJQJaJh
+CJOJQJaJhDoCJOJQJaJh
+h"c'CJOJQJaJhJeCJOJQJaJ(h>3uhT
+h>3uh"zCJOJQJaJh>3uCJOJQJaJh>3uh>3uCJOJQJaJh>3uh"c'CJOJQJaJh>3uhT
+CJOJQJaJh>3uhJeCJOJQJaJhJeh
+CJOJQJaJh>3uCJOJQJaJh
+h"c'CJOJQJaJ(h>3uh"c'>*B*
+CJOJQJaJphp
+%h>3uh"c'B*
+CJOJQJaJphp
+h"zCJOJQJaJh>3uh"zCJOJQJaJ
+~zzzzzzzzvvvokkkkkkkkkkkzkzzkgkh1
+66CJOJQJaJ(+34?@ABCDEFGHINOPQRSTUVWijklmnopqrxy
+u:>FGHOPQRSTUVWjklmnopqr
+banniere_ensitImage 1D:\Sauvegarde_D\Autres\Documents_Divers\Exam_Dev_TD_TP\2019\banniere_ensit.jpg"
+''''Adobe Photoshop CS6 (Windows)2017:01:03 11:07:39
+preuve
+proofSetupBltnenumbuiltinProof	proofCMYK8BIM;-printOutputOptionsCptnboolClbrboolRgsMboolCrnCboolCntCboolLblsboolNgtvboolEmlDboolIntrboolBckgObjcRGBCRd  doub@o
+BrdTUntF#RltBld UntF#RltRsltUntF#Pxl@p
+vectorDataboolPgPsenumPgPsPgPCLeftUntF#RltTop UntF#RltScl UntF#Prc@YcropWhenPrintingboolcropRectBottomlongcropRectLeftlongcropRectRightlongcropRectToplong8BIM
+8BIM8BIM8BIM08BIM-8BIM@@8BIM8BIMExbannierexnullboundsObjcRct1Top longLeftlongBtomlongxRghtlongslicesVlLsObjcslicesliceIDlonggroupIDlongoriginenumESliceOriginautoGeneratedTypeenum
+ESliceTypeImg boundsObjcRct1Top longLeftlongBtomlongxRghtlongurlTEXTnullTEXTMsgeTEXTaltTagTEXTcellTextIsHTMLboolcellTextTEXT	horzAlignenumESliceHorzAligndefault	vertAlignenumESliceVertAligndefaultbgColorTypeenumESliceBGColorTypeNone	topOutsetlong
+leftOutsetlongbottomOutsetlongrightOutsetlong8BIM(?
+8BIM!UAdobe PhotoshopAdobe Photoshop CS68BIM
+nullAFStlongFrInVlLsObjcnullFrIDlongd
+FStsVlLsObjcnullFsIDlongAFrmlongFsFrVlLslongd
+http://ns.adobe.com/xap/1.0/<?xpacket begin="
+" id="W5M0MpCehiHzreSzNTczkc9d"?> <x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 5.3-c011 66.145661, 2012/02/06-14:56:27        "> <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"> <rdf:Description rdf:about="" xmlns:xmp="http://ns.adobe.com/xap/1.0/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/" xmlns:stEvt="http://ns.adobe.com/xap/1.0/sType/ResourceEvent#" xmlns:stRef="http://ns.adobe.com/xap/1.0/sType/ResourceRef#" xmlns:photoshop="http://ns.adobe.com/photoshop/1.0/" xmp:CreatorTool="Adobe Photoshop CS6 (Windows)" xmp:CreateDate="2017-01-03T10:53:33Z" xmp:MetadataDate="2017-01-03T11:07:39Z" xmp:ModifyDate="2017-01-03T11:07:39Z" dc:format="image/jpeg" xmpMM:InstanceID="xmp.iid:DA8EB9A4A4D1E61183D9BBF76052851A" xmpMM:DocumentID="xmp.did:A2F1A4049DD1E61183D9BBF76052851A" xmpMM:OriginalDocumentID="xmp.did:A2F1A4049DD1E61183D9BBF76052851A" photoshop:ColorMode="3"> <xmpMM:History> <rdf:Seq> <rdf:li stEvt:action="created" stEvt:instanceID="xmp.iid:A2F1A4049DD1E61183D9BBF76052851A" stEvt:when="2017-01-03T10:53:33Z" stEvt:softwareAgent="Adobe Photoshop CS6 (Windows)"/> <rdf:li stEvt:action="saved" stEvt:instanceID="xmp.iid:A5F1A4049DD1E61183D9BBF76052851A" stEvt:when="2017-01-03T11:05:45Z" stEvt:softwareAgent="Adobe Photoshop CS6 (Windows)" stEvt:changed="/"/> <rdf:li stEvt:action="saved" stEvt:instanceID="xmp.iid:D98EB9A4A4D1E61183D9BBF76052851A" stEvt:when="2017-01-03T11:07:39Z" stEvt:softwareAgent="Adobe Photoshop CS6 (Windows)" stEvt:changed="/"/> <rdf:li stEvt:action="converted" stEvt:parameters="from application/vnd.adobe.photoshop to image/jpeg"/> <rdf:li stEvt:action="derived" stEvt:parameters="converted from application/vnd.adobe.photoshop to image/jpeg"/> <rdf:li stEvt:action="saved" stEvt:instanceID="xmp.iid:DA8EB9A4A4D1E61183D9BBF76052851A" stEvt:when="2017-01-03T11:07:39Z" stEvt:softwareAgent="Adobe Photoshop CS6 (Windows)" stEvt:changed="/"/> </rdf:Seq> </xmpMM:History> <xmpMM:DerivedFrom stRef:instanceID="xmp.iid:D98EB9A4A4D1E61183D9BBF76052851A" stRef:documentID="xmp.did:A2F1A4049DD1E61183D9BBF76052851A" stRef:originalDocumentID="xmp.did:A2F1A4049DD1E61183D9BBF76052851A"/> </rdf:Description> </rdf:RDF> </x:xmpmeta>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 <?xpacket end="w"?>
+:6495A3E1Java (technique)   Wikip
+jE509B81BIntelliJ IDEA - Vikidia, l'encyclop
+&3DFF7197JavaFX   Wikip
+42495A6BDScene Builder   Wikip
+z3C764C5Conseils pour d
+velopper le parc automobile d'une entreprise
+666666666vvvvvvvvv666666>6666666666666666666666666666666666666
+666666666666hH66666666666666666666666666666666666666666666666666666666666666666
+0@66666 OJPJQJ_HmH0nH0sH0tH0J`
+B*	CJ4KHOJPJQJaJ4mHph6]sHtHT
+B*CJ4KHOJPJQJ^JaJ4ph6]x
+Titre 7 Car$CJOJPJQJ^JaJmHsHtH	X
+Titre 9 Car$CJOJPJQJ^JaJmHsHtH	fJ
+[0Lien hypertexte>*B*phFx
+theme/theme/themeManager.xml
+theme/theme/theme1.xml
+'theme/theme/_rels/themeManager.xml.rels
+[Content_Types].xmlPK-!
+theme/theme/themeManager.xmlPK-!v
+theme/theme/theme1.xmlPK-!
+theme/theme/_rels/themeManager.xml.relsPK]
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<a:clrMap xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" bg1="lt1" tx1="dk1" bg2="lt2" tx2="dk2" accent1="accent1" accent2="accent2" accent3="accent3" accent4="accent4" accent5="accent5" accent6="accent6" hlink="hlink" folHlink="folHlink"/>
+Aptos DisplayCalibri?=
+LESSIEHIMAMADOU Diarra
+LESSIEHINormalMAMADOU Diarra52Microsoft Office Word@
+06,_Toc1934440436&_Toc1934440426 _Toc1934440416_Toc1934440406_Toc1934440396_Toc1934440386_Toc1934440376_Toc193444036	
+ !"#$%&
+()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+4LSummaryInformation(
+<b:Sources SelectedStyle="\APA.XSL" StyleName="APA" xmlns:b="http://schemas.openxmlformats.org/officeDocument/2006/bibliography" xmlns="http://schemas.openxmlformats.org/officeDocument/2006/bibliography"></b:Sources><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<ds:datastoreItem ds:itemID="{AAFED9B2-C524-44F1-9BC3-AC215CBEFB82}" xmlns:ds="http://schemas.openxmlformats.org/officeDocument/2006/customXml"><ds:schemaRefs><ds:schemaRef ds:uri="http://schemas.openxmlformats.org/officeDocument/2006/bibliography"/></ds:schemaRefs></ds:datastoreItem>
+F Document Microsoft Word 97-2003
+MSWordDocWord.Document.8

@@ -1,0 +1,49 @@
+banniere_ensit
+D:\Sauvegarde_D\Autres\Documents_Divers\Exam_Dev_TD_TP\2019\banniere_ensit.jpg
+/Hewlett-Packard HP Color LaserJet CM2320nf MFP
+Format d'épreuve
+Adobe Photoshop
+Adobe Photoshop CS6
+Java (technique)
+IntelliJ IDEA - Vikidia, l'encyclopédie des 8-13 ans
+Scene Builder
+Conseils pour développer le parc automobile d'une entreprise
+Police par défaut
+Tableau Normal
+Aucune liste
+Grille du tableau
+Titre 1 Car
+Titre 2 Car
+Titre 3 Car
+Titre 4 Car
+Titre 5 Car
+Titre 6 Car
+Titre 7 Car
+Titre 8 Car
+Titre 9 Car
+Sous-titre Car
+En-tête de table des matières
+Lien hypertexte
+Times New Roman
+Calibri Light
+Aptos Display
+Courier New
+Cambria Math
+MAMADOU Diarra
+WordDocument
+SummaryInformation
+DocumentSummaryInformation
+MsoDataStore
+ÌÍÇÞÊÂTFÜUS1ÐÚÐÁXLÛÛÀÀ==
+Format d'
+IntelliJ IDEA - Vikidia, l'encyclop
+die des 8-13 ans
+Conseils pour d
+velopper le parc automobile d'une entreprise
+Police par d
+Titre Car
+Sous-titre
+te de table des mati
+Wingdings
+Root Entry
+Properties
